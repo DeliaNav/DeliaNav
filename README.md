@@ -1,4 +1,4 @@
-# 👩‍💻 Delia
+# 👩‍💻 Delia Méndez Navarro
 
 **AI & Big Data Master's Student | Data Engineering | Full-Stack Development**
 
