@@ -79,3 +79,4 @@ Los buenos modelos y analíticas empiezan con software fiable y datos limpios. C
 
 ### Contact & Links | Contacto y Enlaces
 - **LinkedIn:** [Delia Méndez Navarro](https://www.linkedin.com/in/delia-m%C3%A9ndez-navarro-desarrolladoraweb/)
+- **Portfolio:** [delianav.github.io/portfolio](https://delianav.github.io/portfolio/)
